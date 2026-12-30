@@ -1300,7 +1300,7 @@ private:
     size_t allocatedBytes = 0;
     Type** channels = nullptr;
     HeapBlock<char, true> allocatedData;
-    Type* preallocatedChannelSpace[32] = {};
+    Type* preallocatedChannelSpace[64] = {};
     bool isClear = false;
     static constexpr size_t maxAlignment = getMaxAlignment();
 
